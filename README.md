@@ -1,5 +1,5 @@
 # Yii2 Current Environment
-[![Test & Lint](https://github.com/Horat1us/yii2-current-environment/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/Horat1us/yii2-current-environment/actions/workflows/php.yml)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-current-environment/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-current-environment/actions/workflows/php.yml)
 [![codecov](https://codecov.io/gh/Horat1us/yii2-current-environment/branch/master/graph/badge.svg?token=SYWMMUEYTT)](https://codecov.io/gh/Horat1us/yii2-current-environment)
 
 
