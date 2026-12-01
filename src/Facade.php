@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\CurrentEnvironment;
 
@@ -85,7 +87,7 @@ class Facade implements \Stringable, \JsonSerializable
 
     public static function mock(string $value, bool $isDebug = false): self
     {
-        $instance = new self;
+        $instance = new self();
         $instance->replace($value, $isDebug);
         return $instance;
     }
@@ -119,7 +121,7 @@ class Facade implements \Stringable, \JsonSerializable
     protected function constantIsDebug(): bool
     {
         if (defined('YII_DEBUG')) {
-            return (bool)constant('YII_DEBUG');
+            return (bool) constant('YII_DEBUG');
         }
         return false;
     }

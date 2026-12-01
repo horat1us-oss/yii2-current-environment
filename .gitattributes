@@ -8,3 +8,5 @@
 /examples export-ignore
 /README-RU.md export-ignore
 /CHANGELOG.md export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/codecov.yml export-ignore

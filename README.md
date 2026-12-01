@@ -1,6 +1,9 @@
 # Yii2 Current Environment
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-current-environment/version)](https://packagist.org/packages/horat1us/yii2-current-environment)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-current-environment/downloads)](https://packagist.org/packages/horat1us/yii2-current-environment)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-current-environment/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-current-environment/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-current-environment/branch/master/graph/badge.svg?token=SYWMMUEYTT)](https://codecov.io/gh/Horat1us/yii2-current-environment)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-current-environment/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-current-environment)
+[![License](https://poser.pugx.org/horat1us/yii2-current-environment/license)](https://packagist.org/packages/horat1us/yii2-current-environment)
 
 
 [Русская версия](./README-RU.md)
