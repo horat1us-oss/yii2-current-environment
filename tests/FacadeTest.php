@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\CurrentEnvironment\Tests;
 
@@ -17,7 +19,7 @@ class FacadeTest extends TestCase
     public static function valueProvider(): \Generator
     {
         // ensure correct constant value returning
-        yield [new CurrentEnvironment\Facade, CurrentEnvironment\Facade::PRODUCTION,];
+        yield [new CurrentEnvironment\Facade(), CurrentEnvironment\Facade::PRODUCTION,];
 
         // ensure using protected constantValue method if no test value set
         $stub = new class extends CurrentEnvironment\Facade {
@@ -41,7 +43,7 @@ class FacadeTest extends TestCase
 
     public static function matchesProvider(): \Generator
     {
-        yield [new CurrentEnvironment\Facade, [], false];
+        yield [new CurrentEnvironment\Facade(), [], false];
 
         foreach (self::valueProvider() as [$facade, $value]) {
             yield [$facade, [$value,], true,];
@@ -58,9 +60,9 @@ class FacadeTest extends TestCase
 
     public function testToString(): void
     {
-        $value =__METHOD__;
+        $value = __METHOD__;
         $facade = CurrentEnvironment\Facade::mock($value);
-        $this->assertSame($value, (string)$facade);
+        $this->assertSame($value, (string) $facade);
     }
 
     public function testJsonSerialize(): void
